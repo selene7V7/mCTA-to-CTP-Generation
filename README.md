@@ -1,8 +1,8 @@
-# mCTA-to-CTP Medical Image Reconstruction
+# mCTA-to-CTP Medical Image Generation
 
 ##  Overview
 
-This project explores deep learning-based reconstruction of CT perfusion (CTP) parameter maps from multi-phase CT angiography (mCTA) images for acute ischemic stroke (AIS) diagnosis.
+This project explores deep learning-based generation of CT perfusion (CTP) parameter maps from multi-phase CT angiography (mCTA) images for acute ischemic stroke (AIS) diagnosis.
 
 Different generative models were evaluated to improve reconstruction quality and support rapid medical imaging analysis in resource-limited clinical environments.
 
